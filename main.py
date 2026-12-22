@@ -1,1 +1,4 @@
-print("Demarrage du projet TP CN3")
+from fonctions import verifier_position
+
+position = (3, 5)
+print("Position valide :", verifier_position(*position))
